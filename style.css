@@ -12,7 +12,7 @@
     align-items: center;
     padding-top: 15px;
 
-    border: 2px solid black;
+    border: 2px solid white;
     border-radius: 8px;
     margin-bottom: 15px;
 }
@@ -41,8 +41,8 @@ h1{
 }
 
 body {
-    background-color: #f1eddf;
-    color: black;
+    background-color: #942f53;
+    color: white;
 }
 
 
